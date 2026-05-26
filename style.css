@@ -1,0 +1,124 @@
+/* li { list-style-type: none; } */
+/* Estilos generales para que se parezca a las capturas */
+body {
+    background-color: #fdfaf2; /* Fondo crema suave de la página */
+    font-family: sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Ocultar el enlace de accesibilidad y mostrarlo solo al presionar 'Tab' */
+.skip-link {
+    position: absolute;
+    top: -40px;
+    left: 0;
+    background: #0000ff;
+    color: white;
+    padding: 8px;
+    z-index: 100;
+    text-decoration: none;
+}
+.skip-link:focus {
+    top: 0;
+}
+
+/* REQUISITO: Dar estilo al encabezado gris */
+header {
+    background-color: #cccccc; /* Fondo gris de la captura */
+    padding: 20px;
+    text-align: center;
+}
+
+h1 {
+    font-family: 'Georgia', serif;
+    font-style: italic;
+    color: #1a1aff;
+    margin-top: 20px;
+}
+
+/* REQUISITO PUNTO 4: Hacer que el nav use inline-block y tenga ancho de ~80% */
+nav {
+    display: inline-block;
+    width: 80%;
+}
+
+nav a {
+    margin: 0 15px;
+    color: #4b0082;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+/* REQUISITO PUNTO 5: Selector descendiente para la imagen del nav (~10% de ancho) */
+nav img {
+    width: 10%;
+    position: relative;
+    top: 20px; /* Desplazamiento solicitado en la guía */
+}
+
+/* Estilo para el cuadro amarillo de la página de inicio */
+.intro-box {
+    background-color: #ffff00; /* Amarillo brillante de la captura */
+    padding: 20px;
+    font-size: 1.3rem;
+    line-height: 1.5;
+    margin-top: 20px;
+}
+
+footer {
+    background-color: #cccccc;
+    padding: 10px;
+    margin-top: 20px;
+    font-size: 0.9rem;
+}
+/* ==========================================
+   REQUISITO PASO 5, 6 y 7: Estilos de Grid para Neighborhood Walks
+   ========================================== */
+
+/* La clase grid activa la rejilla de dos columnas con fondo amarillo */
+.grid {
+    background-color: #ffff00; /* Amarillo brillante de la captura */
+    padding: 20px;
+    margin-top: 20px;
+    
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* Divide el espacio exactamente en 2 columnas */
+    gap: 20px; /* Espacio uniforme entre las imágenes (punto 7: row-gap / gap) */
+    justify-content: center;
+    align-items: center;
+}
+
+/* REQUISITO PUNTO 6: Selector descendiente para que SOLO las imágenes de la clase grid midan 100% */
+.grid img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+/* ==========================================
+   REQUISITO PUNTO 8: Estilos de Flexbox para Michigan Parks
+   ========================================== */
+
+/* La clase flex activa la caja flexible con fondo amarillo */
+.flex {
+    background-color: #ffff00; /* Amarillo brillante de la captura */
+    padding: 20px;
+    margin-top: 20px;
+    
+    display: flex;
+    flex-wrap: wrap; /* REQUISITO: Permite que las imágenes bajen a la siguiente línea */
+    justify-content: space-around; /* REQUISITO: Distribuye los espacios horizontalmente */
+    align-items: center; /* REQUISITO: Alinea verticalmente al centro */
+    gap: 15px; /* Espacio entre las tarjetas de imágenes */
+}
+
+/* Controlamos el tamaño de las imágenes dentro del contenedor flex */
+.flex img {
+    width: 22%; /* Hace que quepan aproximadamente 4 imágenes por fila */
+    min-width: 200px; /* Evita que se encojan demasiado en pantallas pequeñas */
+    height: auto;
+    display: block;
+}
+/* Asegura un excelente contraste dentro de los bloques amarillos para pasar WAVE */
+.intro-box, .grid, .flex {
+    color: #111111; 
+}
